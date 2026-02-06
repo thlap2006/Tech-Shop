@@ -1,0 +1,136 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>iPhone 17 Pro Max 256GB</title>
+
+    <style>
+        /* ===== BACKGROUND ===== */
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+        }
+
+            body::before {
+                content: "";
+                position: fixed;
+                inset: 0;
+                background: url("images/TRANGCHU/BG.jpg") center/cover no-repeat;
+                filter: blur(12px) brightness(35%);
+                z-index: -2;
+            }
+
+            body::after {
+                content: "";
+                position: fixed;
+                inset: 0;
+                background: rgba(0,0,0,0.45);
+                z-index: -1;
+            }
+
+        /* ===== LAYOUT ===== */
+        .wrapper {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        /* ===== BACK BTN ===== */
+        .back {
+            display: inline-block;
+            margin-bottom: 25px;
+            padding: 10px 16px;
+            background: orange;
+            color: black;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* ===== CARD ===== */
+        .card {
+            display: flex;
+            gap: 50px;
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(18px);
+            border-radius: 18px;
+            padding: 35px;
+            box-shadow: 0 0 30px rgba(0,0,0,.6);
+        }
+
+            /* image */
+            .card img {
+                width: 420px;
+                border-radius: 15px;
+            }
+
+        /* info */
+        h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            color: #ff3b3b;
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        ul {
+            color: #ddd;
+            line-height: 1.7;
+        }
+
+        .buy {
+            margin-top: 20px;
+            padding: 12px 26px;
+            background: orange;
+            border: none;
+            border-radius: 10px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* responsive */
+        @media(max-width:900px) {
+            .card {
+                flex-direction: column;
+                text-align: center;
+            }
+
+                .card img {
+                    width: 100%;
+                }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrapper">
+
+        <a href="index.html" class="back">⬅ Trang chủ</a>
+
+        <div class="card">
+            <img src="images/TRANGCHU/1.png">
+
+            <div>
+                <h2>🔥 iPhone 17 Pro Max 256GB</h2>
+                <p class="price">36.690.000đ</p>
+
+                <ul>
+                    <li>Chip A19 Pro mạnh nhất hiện nay</li>
+                    <li>Màn hình 6.9" 120Hz Super Retina XDR</li>
+                    <li>Camera 48MP + Zoom quang học 10x</li>
+                    <li>Pin lớn dùng 2 ngày</li>
+                    <li>Khung Titan cao cấp – siêu bền</li>
+                </ul>
+
+                <button class="buy">Mua ngay</button>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
+

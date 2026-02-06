@@ -1,0 +1,120 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>iPhone 16 Pro Max 512GB</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            color: white;
+        }
+
+            body::before {
+                content: "";
+                position: fixed;
+                inset: 0;
+                background: url("images/TRANGCHU/BG.jpg") center/cover no-repeat;
+                filter: blur(12px) brightness(35%);
+                z-index: -2;
+            }
+
+            body::after {
+                content: "";
+                position: fixed;
+                inset: 0;
+                background: rgba(0,0,0,0.45);
+                z-index: -1;
+            }
+
+        .wrapper {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .back {
+            padding: 10px 16px;
+            background: orange;
+            border-radius: 8px;
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .card {
+            display: flex;
+            gap: 50px;
+            margin-top: 25px;
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(18px);
+            border-radius: 18px;
+            padding: 35px;
+        }
+
+            .card img {
+                width: 420px;
+                border-radius: 15px;
+            }
+
+        .price {
+            color: #ff4444;
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        ul {
+            color: #ddd;
+            line-height: 1.7;
+        }
+
+        .buy {
+            margin-top: 20px;
+            padding: 12px 26px;
+            background: orange;
+            border: none;
+            border-radius: 10px;
+        }
+
+        @media(max-width:900px) {
+            .card {
+                flex-direction: column;
+                text-align: center;
+            }
+
+                .card img {
+                    width: 100%;
+                }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrapper">
+
+        <a href="index.html" class="back">⬅ Trang chủ</a>
+
+        <div class="card">
+            <img src="images/TRANGCHU/2.png">
+
+            <div>
+                <h2>🔥 iPhone 16 Pro Max 512GB</h2>
+                <p class="price">27.500.000đ</p>
+
+                <ul>
+                    <li>Bộ nhớ 512GB siêu rộng</li>
+                    <li>Chip A18 Pro hiệu năng cao</li>
+                    <li>Màn hình 120Hz mượt mà</li>
+                    <li>Camera 48MP quay 4K HDR</li>
+                    <li>Sạc nhanh + MagSafe</li>
+                </ul>
+
+                <button class="buy">Mua ngay</button>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
+
